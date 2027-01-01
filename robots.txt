@@ -1,0 +1,6 @@
+# Los buscadores solo leen el robots.txt de la raíz del dominio.
+# Si esta página se publica en istanbulcerrahi.com/es/, añada la línea Sitemap al robots.txt principal.
+User-agent: *
+Allow: /
+
+Sitemap: https://istanbulcerrahi.com/es/sitemap.xml
