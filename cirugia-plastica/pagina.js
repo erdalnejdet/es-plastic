@@ -34,5 +34,7 @@
     if (b) { picked.has(b.value) ? picked.delete(b.value) : picked.add(b.value); window.ICH.track('procedure_toggle', { item: b.value, on: picked.has(b.value) }); sync(); }
     if (e.target.closest('.lista__x')) { picked.clear(); sync(); }
   });
+  /* El botón flotante espera a que la portada salga de la pantalla */
+  new IntersectionObserver(([x]) => document.body.classList.toggle('en-portada', x.isIntersecting), { threshold: .3 }).observe($('.hero'));
   zone('rostro');
 })();
