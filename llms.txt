@@ -3,7 +3,7 @@
 > İstanbul Cerrahi Hastanesi es un hospital situado en Fulya, Ferah Sokağı No: 22, 34365 Şişli, Estambul (Turquía). Esta página explica en español la cirugía plástica. Teléfono: +90 212 296 94 50. WhatsApp: +90 531 650 76 57.
 
 ## Páginas
-- [Cirugía plástica en Estambul](https://istanbulcerrahi.com/es/cirugia-plastica/): rostro, nariz, pecho y cuerpo.
+- [Cirugía plástica en Estambul](https://es-plastic.vercel.app/cirugia-plastica/): rostro, nariz, pecho y cuerpo.
 
 ## Cirugía plástica
 - Rostro: lifting facial, blefaroplastia y mentoplastia.

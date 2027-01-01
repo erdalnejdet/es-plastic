@@ -9,7 +9,7 @@
 import datetime, html, json, pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-BASE = 'https://istanbulcerrahi.com/es/'      # cambiar si las páginas se publican en otra dirección
+BASE = 'https://es-plastic.vercel.app/'      # cambiar si las páginas se publican en otra dirección
 SITE = 'https://istanbulcerrahi.com/'
 HOY = datetime.date.today().isoformat()
 HOSPITAL = {'@id': SITE + '#hospital'}

@@ -1,3 +1,7 @@
 mail-config.php
 mail-error.log
 .claude/
+node_modules/
+.env
+.env.local
+.vercel/
